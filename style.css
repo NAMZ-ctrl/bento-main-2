@@ -1,0 +1,285 @@
+:root{
+    --yellow-500: hsl(39, 100%, 71%);
+    --yellow-100: hsl(31, 66%, 93%);
+    --black: hsl(0, 0%, 7%);
+    --purple-500: hsl(256, 67%, 59%);
+    --purple-100: hsl(254, 88%, 90%);
+    --white:  hsl(0, 0%, 100%);
+}
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    gap: 30px;
+}
+@font-face {
+    font-family: "DM Sans", sans-serif;
+    src: url(https://fonts.google.com/specimen/DM+Sans);
+    font-weight: 400 500;
+}
+body > *{
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+}
+main{
+    display: grid;
+    margin: 0;
+    grid-template-areas: 
+    'one'
+    'two'
+    'three'
+    'four'
+    'five'
+    'six'
+    'seven'
+    'eight';
+}
+main > section{
+    border-radius: 15px;
+    /* font-size: 24px; */
+    
+}
+main > :nth-child(1){grid-area: one;}
+main > :nth-child(2){grid-area: two;}
+main > :nth-child(3){grid-area: three;}
+main > :nth-child(4){grid-area: four;}
+main > :nth-child(5){grid-area: five;}
+main > :nth-child(6){grid-area: six;}
+main > :nth-child(7){grid-area: seven;}
+main > :nth-child(8){grid-area: eight;}
+.growth{
+    background-color: var(--purple-500);
+    text-align: center;
+    padding: 2rem;
+    div{
+        font-size: 2rem;
+        color: white;
+        margin-bottom: 20px;
+    }
+    img{
+        width: 80%;
+    }
+    p{
+        color: lightgray;
+        margin-top: -4px;
+    }
+}
+.multiple-accounts{
+    font-size: 20px;
+    background-color: var(--white);
+    padding: 1rem;
+    img{
+        width: 100%;
+    }
+}
+.consistent{
+    background-color: var(--yellow-500);
+    font-size: 24px;
+    /* border: 10px solid var(--white); */
+    text-wrap: balance;
+}
+.schedule{
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    align-items: center;
+    background-color: var(--purple-100);
+    padding: 10px 5px;
+    text-align: center;
+    text-wrap: balance;
+    .social-media{
+        font-size: 20px;
+        font-weight: 500;
+    }
+    p{
+        font-size: 13px;
+    }
+    img{
+        width: 80%;
+    }
+}
+.grow-followers{
+    display: flex;
+    background-color: var(--purple-500);
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 1.8rem;
+    gap: 15px;
+    img{
+        width: 60%;
+    }
+}
+.growth > div > span{
+    color: var(--yellow-500);
+}
+.percent{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: var(--white);
+    padding: 5px 30px 5px 10px;
+    img{
+        width: 70%;
+    }
+}
+.percentage{
+    margin-bottom: 10px;
+    display: block;
+    font-weight: 400;
+    font-size: 40px;
+}
+.schedule-content{
+    display: flex;
+    /* justify-content: center;
+    align-items: center; */
+    padding: 10px;
+    text-wrap: balance;
+    flex-direction: column;
+    font-weight: 400;
+    background-color: var(--yellow-100);
+    font-size: 34px;
+    img{
+        width: 40%;
+    }
+}
+.quicker{
+    color: var(--purple-500);
+    
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    font-weight: 500j;
+    gap: 24px;
+    font-weight: 500;
+    font-size: 24px;
+    padding: 10px 20px 20px 10px;
+    justify-content: left;
+    background-color: var(--yellow-500);
+    img{
+        width: 70%;
+    }
+}
+.white{
+    box-shadow: 1px 1px 1px 1px lightgray;
+}
+.social-media{
+    font-size: 40px;
+}
+.white-text{
+    color: white;
+}
+
+@media (max-width: 794px){
+
+    main{
+        grid-template-columns: minmax(200px, 300px);
+        gap: 24px;
+    }
+    .consistent{
+        height: 200px;
+        overflow: hidden;
+        padding: 5px 30px 0px 5px;
+        img{
+            width: 70%;
+            margin-top: 15px;
+        }
+
+    }
+    .grow-followers{
+        flex-direction: column;
+        
+    }
+    main > :nth-child(4){
+        padding: 10px;
+    }
+    main > :nth-child(5){
+        padding: 20px 2rem;
+    }
+}
+@media (min-width: 795px){
+    body{
+        height: 100vh;
+    }
+    main{
+        gap: 20px;
+        grid-template-columns: repeat(4, minmax(150px, 200px));
+        grid-template-rows: 100px 100px 50px 100px 100px 50px;
+        grid-template-areas: 
+        'seven one one four'
+        'seven one one four'
+        'seven two three four'
+        'eight two three four'
+        'eight six five five'
+        'eight six five five';
+    }
+    main > :nth-child(1){
+        font-size: 15px;
+        text-wrap: balance;
+    }
+    main > :nth-child(3){
+        text-wrap: balance;
+        padding: 0px 5px;
+        padding-top: 5px;
+        padding-left: 10px;
+        padding-right: 10px;
+        font-size: 24px;
+        overflow: hidden;
+        img{
+            width: 70%;
+            margin-bottom: -10px;
+        }
+    }
+    main > :nth-child(4){
+        text-align: left;
+        padding: 10px 30px;
+        padding-left: 2.5rem;
+        font-size: 20px;
+        text-wrap: wrap;
+        overflow: hidden;
+        img{
+            height: 250px;
+            width: 250px;
+            margin-left: -100px;
+            margin-right: -220px;
+        }
+    }
+    main > :nth-child(5){
+        font-size: 28px;
+        text-align: left;
+        padding: 5px 10px;
+        font-weight: 400;
+        img{
+            width: 40%;
+
+        }
+    }
+    main > :nth-child(7){
+        padding: 30px 10px;
+        text-align: left;
+        img{
+            width: 80%;
+            justify-self: center;
+            align-self: center;
+        }
+    }
+    main >:nth-child(8){
+        padding-left: 20px;
+        text-wrap: balance;
+        img{
+            width: 90%;
+        }
+    }
+    main > :nth-child(2){
+        overflow: hidden;
+        img{
+            min-width: 250px;
+        }
+    }
+    main > :nth-child(6){
+        gap: 10px;
+    }
+}
